@@ -479,6 +479,7 @@ def main() -> int:
     args, qt_args = parser.parse_known_args()
     app = QApplication([sys.argv[0], *qt_args])
     app.setApplicationName("PhotoFileManager")
+    app.setApplicationVersion("0.1.1")
     window = MainWindow(
         history_path=(args.self_test_report.parent / "history.sqlite3")
         if args.self_test_report
